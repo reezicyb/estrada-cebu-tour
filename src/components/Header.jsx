@@ -3,6 +3,7 @@ const NAV_ITEMS = [
   { id: "profile", label: "Profile" },
   { id: "stops", label: "Timeline" },
   { id: "journal-certificate", label: "Journal & Certificate" },
+  { id: "arcade", label: "Arcade" },
 ];
 
 export default function Header({ academicTerm, activeSection, onNavigate }) {
