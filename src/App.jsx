@@ -10,6 +10,7 @@ import {
   TOUR_LANDING,
 } from "./data/tourData";
 import { TOUR_STOPS } from "./data/tourStops";
+import ArcadeSection from "./sections/ArcadeSection";
 import JournalCertSection from "./sections/JournalCertSection";
 import LandingSection from "./sections/LandingSection";
 import ProfileSection from "./sections/ProfileSection";
@@ -139,6 +140,7 @@ export default function App() {
             onOpenCertificate={openCertificateLightbox}
           />
         )}
+        {activeSection === "arcade" && <ArcadeSection />}
       </main>
 
       <Footer profile={STUDENT_PROFILE} />
